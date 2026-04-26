@@ -1,0 +1,26 @@
+{
+  "name": "claudemas",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:portal": "npm run dev -w apps/portal",
+    "dev:app-one": "npm run dev -w apps/app-one",
+    "dev:app-two": "npm run dev -w apps/app-two",
+    "build:portal": "npm run build -w apps/portal",
+    "build:app-one": "npm run build -w apps/app-one",
+    "build:app-two": "npm run build -w apps/app-two",
+    "build:all": "npm run build:portal && npm run build:app-one && npm run build:app-two && node scripts/assemble.mjs",
+    "typecheck": "npm run typecheck -w apps/portal && npm run typecheck -w apps/app-one && npm run typecheck -w apps/app-two",
+    "swa:start": "swa start dist --api-location http://localhost:7071",
+    "clean": "rm -rf dist apps/*/dist"
+  },
+  "devDependencies": {
+    "@azure/static-web-apps-cli": "^2.0.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

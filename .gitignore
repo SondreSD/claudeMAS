@@ -1,0 +1,40 @@
+# Node
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Azure Functions
+api/local.settings.json
+api/bin/
+api/obj/
+.python_packages/
+
+# Bicep
+*.bicepparam
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# SWA CLI
+.swa/
+swa-cli.config.json.bak

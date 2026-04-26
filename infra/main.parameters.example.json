@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "appName": { "value": "claudemas" },
+    "env": { "value": "dev" },
+    "location": { "value": "westeurope" },
+    "aadClientId": { "value": "REPLACE_WITH_AAD_CLIENT_ID" },
+    "aadClientSecretUri": { "value": "https://REPLACE-KV-NAME.vault.azure.net/secrets/aad-client-secret" },
+    "keyVaultAdminObjectIds": { "value": [] }
+  }
+}
